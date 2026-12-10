@@ -1,0 +1,60 @@
+{"question": "What is the risk class of DX-101?", "device": "DX-101", "doc": "technical_file", "expected": "IIa"}
+{"question": "How is DX-101 sterilized?", "device": "DX-101", "doc": "technical_file", "expected": "gamma irradiation"}
+{"question": "At what temperature should DX-101 be stored?", "device": "DX-101", "doc": "label", "expected": "25"}
+{"question": "Which ageing study evidence exists for DX-101?", "device": "DX-101", "doc": "risk_file", "expected": "36"}
+{"question": "How many publications were appraised for DX-101?", "device": "DX-101", "doc": "clinical_evaluation", "expected": "12"}
+{"question": "What is the risk class of DX-102?", "device": "DX-102", "doc": "technical_file", "expected": "IIa"}
+{"question": "How is DX-102 sterilized?", "device": "DX-102", "doc": "technical_file", "expected": "gamma irradiation"}
+{"question": "At what temperature should DX-102 be stored?", "device": "DX-102", "doc": "label", "expected": "25"}
+{"question": "Which ageing study evidence exists for DX-102?", "device": "DX-102", "doc": "risk_file", "expected": "60"}
+{"question": "How many publications were appraised for DX-102?", "device": "DX-102", "doc": "clinical_evaluation", "expected": "40"}
+{"question": "What is the risk class of DX-103?", "device": "DX-103", "doc": "technical_file", "expected": "IIb"}
+{"question": "How is DX-103 sterilized?", "device": "DX-103", "doc": "technical_file", "expected": "ethylene oxide"}
+{"question": "At what temperature should DX-103 be stored?", "device": "DX-103", "doc": "label", "expected": "25"}
+{"question": "Which ageing study evidence exists for DX-103?", "device": "DX-103", "doc": "risk_file", "expected": "24"}
+{"question": "How many publications were appraised for DX-103?", "device": "DX-103", "doc": "clinical_evaluation", "expected": "34"}
+{"question": "What is the risk class of DX-104?", "device": "DX-104", "doc": "technical_file", "expected": "IIb"}
+{"question": "How is DX-104 sterilized?", "device": "DX-104", "doc": "technical_file", "expected": "ethylene oxide"}
+{"question": "At what temperature should DX-104 be stored?", "device": "DX-104", "doc": "label", "expected": "25"}
+{"question": "Which ageing study evidence exists for DX-104?", "device": "DX-104", "doc": "risk_file", "expected": "24"}
+{"question": "How many publications were appraised for DX-104?", "device": "DX-104", "doc": "clinical_evaluation", "expected": "11"}
+{"question": "What is the risk class of DX-105?", "device": "DX-105", "doc": "technical_file", "expected": "IIa"}
+{"question": "How is DX-105 sterilized?", "device": "DX-105", "doc": "technical_file", "expected": "ethylene oxide"}
+{"question": "At what temperature should DX-105 be stored?", "device": "DX-105", "doc": "label", "expected": "25"}
+{"question": "Which ageing study evidence exists for DX-105?", "device": "DX-105", "doc": "risk_file", "expected": "60"}
+{"question": "How many publications were appraised for DX-105?", "device": "DX-105", "doc": "clinical_evaluation", "expected": "33"}
+{"question": "What is the risk class of DX-106?", "device": "DX-106", "doc": "technical_file", "expected": "IIa"}
+{"question": "How is DX-106 sterilized?", "device": "DX-106", "doc": "technical_file", "expected": "ethylene oxide"}
+{"question": "At what temperature should DX-106 be stored?", "device": "DX-106", "doc": "label", "expected": "25"}
+{"question": "Which ageing study evidence exists for DX-106?", "device": "DX-106", "doc": "risk_file", "expected": "24"}
+{"question": "How many publications were appraised for DX-106?", "device": "DX-106", "doc": "clinical_evaluation", "expected": "26"}
+{"question": "What is the risk class of DX-107?", "device": "DX-107", "doc": "technical_file", "expected": "IIb"}
+{"question": "How is DX-107 sterilized?", "device": "DX-107", "doc": "technical_file", "expected": "ethylene oxide"}
+{"question": "At what temperature should DX-107 be stored?", "device": "DX-107", "doc": "label", "expected": "25"}
+{"question": "Which ageing study evidence exists for DX-107?", "device": "DX-107", "doc": "risk_file", "expected": "60"}
+{"question": "How many publications were appraised for DX-107?", "device": "DX-107", "doc": "clinical_evaluation", "expected": "19"}
+{"question": "What is the risk class of DX-108?", "device": "DX-108", "doc": "technical_file", "expected": "IIa"}
+{"question": "How is DX-108 sterilized?", "device": "DX-108", "doc": "technical_file", "expected": "gamma irradiation"}
+{"question": "At what temperature should DX-108 be stored?", "device": "DX-108", "doc": "label", "expected": "25"}
+{"question": "Which ageing study evidence exists for DX-108?", "device": "DX-108", "doc": "risk_file", "expected": "24"}
+{"question": "How many publications were appraised for DX-108?", "device": "DX-108", "doc": "clinical_evaluation", "expected": "12"}
+{"question": "What is the risk class of DX-109?", "device": "DX-109", "doc": "technical_file", "expected": "IIb"}
+{"question": "How is DX-109 sterilized?", "device": "DX-109", "doc": "technical_file", "expected": "ethylene oxide"}
+{"question": "At what temperature should DX-109 be stored?", "device": "DX-109", "doc": "label", "expected": "25"}
+{"question": "Which ageing study evidence exists for DX-109?", "device": "DX-109", "doc": "risk_file", "expected": "60"}
+{"question": "How many publications were appraised for DX-109?", "device": "DX-109", "doc": "clinical_evaluation", "expected": "35"}
+{"question": "What is the risk class of DX-110?", "device": "DX-110", "doc": "technical_file", "expected": "IIb"}
+{"question": "How is DX-110 sterilized?", "device": "DX-110", "doc": "technical_file", "expected": "gamma irradiation"}
+{"question": "At what temperature should DX-110 be stored?", "device": "DX-110", "doc": "label", "expected": "30"}
+{"question": "Which ageing study evidence exists for DX-110?", "device": "DX-110", "doc": "risk_file", "expected": "36"}
+{"question": "How many publications were appraised for DX-110?", "device": "DX-110", "doc": "clinical_evaluation", "expected": "27"}
+{"question": "What is the risk class of DX-111?", "device": "DX-111", "doc": "technical_file", "expected": "IIa"}
+{"question": "How is DX-111 sterilized?", "device": "DX-111", "doc": "technical_file", "expected": "ethylene oxide"}
+{"question": "At what temperature should DX-111 be stored?", "device": "DX-111", "doc": "label", "expected": "25"}
+{"question": "Which ageing study evidence exists for DX-111?", "device": "DX-111", "doc": "risk_file", "expected": "24"}
+{"question": "How many publications were appraised for DX-111?", "device": "DX-111", "doc": "clinical_evaluation", "expected": "27"}
+{"question": "What is the risk class of DX-112?", "device": "DX-112", "doc": "technical_file", "expected": "IIb"}
+{"question": "How is DX-112 sterilized?", "device": "DX-112", "doc": "technical_file", "expected": "gamma irradiation"}
+{"question": "At what temperature should DX-112 be stored?", "device": "DX-112", "doc": "label", "expected": "30"}
+{"question": "Which ageing study evidence exists for DX-112?", "device": "DX-112", "doc": "risk_file", "expected": "60"}
+{"question": "How many publications were appraised for DX-112?", "device": "DX-112", "doc": "clinical_evaluation", "expected": "26"}
