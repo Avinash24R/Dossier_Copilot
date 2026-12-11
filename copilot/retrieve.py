@@ -27,13 +27,20 @@ class Index:
         self.df = collections.Counter(t for tf in self.tf for t in tf)
         self.devices = {c["device"] for c in self.chunks}
 
-    def device_in(self, question):
-        q = norm(question)
-        hits = [d for d in self.devices if norm(d) in q]
-        return max(hits, key=len) if hits else None
+    def devices_in(self, question):
+        """Every indexed device named in the question (DX-10 never matches DX-101)."""
+        q = question.lower()
+        return sorted(d for d in self.devices if re.search(
+            r"(?<![a-z0-9])" + r"[-\s]?".join(re.findall(r"[a-z]+|\d+", d.lower())) + r"(?![a-z0-9])", q))
 
     def search(self, question, k=4, scope=True):
-        device = self.device_in(question) if scope else None
+        """Top k passages. A question naming several devices gets k for each."""
+        named = self.devices_in(question) if scope else []
+        if named:
+            return [c for d in named for c in self._rank(question, k, d)]
+        return self._rank(question, k, None)
+
+    def _rank(self, question, k, device):
         n, scored = len(self.chunks), []
         for i, tf in enumerate(self.tf):
             if device and self.chunks[i]["device"] != device:

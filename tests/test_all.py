@@ -24,6 +24,9 @@ class Verify(unittest.TestCase):
     def test_grouped_citation(self):
         self.assertEqual(verify("Shelf life is 36 months [S1, S1].", SRC)["status"], "grounded")
 
+    def test_model_punctuation(self):
+        self.assertEqual(verify("Store below 25 C \u3010S1\u2020L2\u3011.", SRC)["status"], "grounded")
+
     def test_abstain(self):
         self.assertEqual(verify(ABSTAIN, SRC)["status"], "abstained")
 
@@ -41,6 +44,10 @@ class Pipeline(unittest.TestCase):
 
     def test_device_scope(self):
         self.assertTrue(all(c["device"] == "DX-105" for c in self.index.search("How is DX-105 sterilized?")))
+
+    def test_comparison_gets_both_devices(self):
+        found = self.index.search("Compare the label of DX-101 and DX-102")
+        self.assertEqual({c["device"] for c in found}, {"DX-101", "DX-102"})
 
     def test_planted_contradictions(self):
         self.assertEqual({i["device"] for i in check(self.index)}, {"DX-103", "DX-107", "DX-110"})

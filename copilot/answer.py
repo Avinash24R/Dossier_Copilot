@@ -18,7 +18,7 @@ def build_request(question, sources, model):
     context = "\n\n".join(
         f"[S{i}] {s['device']} / {s['doc']} / page {s['page']}\n{s['text']}"
         for i, s in enumerate(sources, 1))
-    return {"model": model, "temperature": 0.0, "max_tokens": 400, "stream": False,
+    return {"model": model, "temperature": 0.0, "max_tokens": 1500, "stream": False,
             "messages": [{"role": "system", "content": SYSTEM},
                          {"role": "user", "content": f"{context}\n\nQuestion: {question}"[:16000]}]}
 
@@ -27,7 +27,7 @@ def headers(key, corpus_version):
     # exact_only: a similar question must never reuse another answer.
     # context version: editing any document invalidates cached answers.
     # (Both take effect with the gateway's CACHE_POLICY=tirac.)
-    return {"Authorization": f"Bearer {key}", "Content-Type": "application/json",
+    return {"Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": "dossier-copilot/0.1",
             "x-cache-mode": "exact_only", "x-context-version": corpus_version}
 
 

@@ -1,7 +1,6 @@
 # Dossier Copilot
 
-A system for answering questions from medical-device documentation with
-page-level citations and deterministic verification.
+Cited, checked answers over medical-device technical documentation. Runs on top of
 [AI Gateway](https://github.com/Avinash24R/AI_Gateway). All demo data is fictional.
 
 ```
@@ -13,6 +12,14 @@ QA set -> split by document -> LoRA fine-tuning
 
 **Design choice:** retrieval supplies the facts; fine-tuning is for terminology, answer format and
 knowing when to say "not found". Documents and rules change; fine-tuned weights do not follow them.
+
+## Real documents, real model
+```bash
+export GW_URL=https://your-gateway GW_KEY=your-gateway-key
+bash run.sh
+```
+Downloads four public FDA 510(k) summaries, checks the expected answers against their text, then scores the
+model through your gateway. Report: `data/real/results.md`.
 
 ## Run
 ```bash
